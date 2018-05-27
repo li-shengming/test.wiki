@@ -7,4 +7,4 @@
 
 ## 3.[程序员素质理解](https://github.com/LiShengmingGitHub/EffectiveStudy/blob/master/%E7%A8%8B%E5%BA%8F%E5%91%98%E7%B4%A0%E8%B4%A8%E7%90%86%E8%A7%A3.md)
 
-## 4.[知识点索引](https://github.com/LiShengmingGitHub/EffectiveStudy/blob/master/INDEX.md)
+## 4.[知识&经验](https://github.com/LiShengmingGitHub/EffectiveStudy/blob/master/INDEX.md)
