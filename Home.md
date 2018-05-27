@@ -9,4 +9,4 @@
 
 ## 4.[知识积累](https://github.com/LiShengmingGitHub/EffectiveStudy/blob/master/INDEX.md)
 
-## 5.[个人简历](https://github.com/LiShengmingGitHub/EffectiveStudy/blob/master/INDEX.md)
+## 5.[个人简历](https://github.com/LiShengmingGitHub/EffectiveStudy/blob/master/RESUME.md)
